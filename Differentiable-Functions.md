@@ -1,6 +1,6 @@
 ## Learning system combinators.
 
-Two crucial ingredients for building learning systems are what we call _differentiable functions_ and _linear structures_ (i.e., vector space structures). We use the term differentiable function for a function with a gradient (more precisely an adjoint derivative), i.e., (an abstraction of) a differentiable function on a vector space with inner product.
+A crucial ingredient for building learning systems is what we call _differentiable functions_. We use the term differentiable function for a function with a gradient (more precisely an adjoint derivative), i.e., (an abstraction of) a differentiable function on a vector space with inner product.
 
 ## Differentiable functions
 
