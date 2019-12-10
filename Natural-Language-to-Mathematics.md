@@ -8,7 +8,6 @@ Our goal is to extract from typical mathematical prose, which is a mixture of na
 * Most obviously, if there is an error in parsing, the result is most likely to not be valid mathematics, so one can try to modify the first result till it becomes valid.
 * Further, that statements in the literature are usually not just valid statements but actually true gives plenty of feedback, allowing for unsupervised learning.
 
-
 ## Basic architecture
 
 * The Stanford parser is used on the  prose to obtain constituency parsed trees, i.e., representing sentences as their constituents.
@@ -29,7 +28,7 @@ The target language has to admit the following structure on its _expressions_
   * universes (possibly just ignoring them).
 * We can parse tokens into a predefined vocabulary, and have rules for enlarging this by definitions.
 
-#### Remarks:
+### Remarks
 
 * As we are using _propositions as types_, the above operations and expressions will have many cases if the final implementation is not HoTT.
 * The intent is that one can use the formula parsing to drop down to code to do things that are not supported in natural language, for instance new _inductive types_ in homotopy type theory.

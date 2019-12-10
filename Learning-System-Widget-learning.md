@@ -1,3 +1,7 @@
+# Obsolete documentation
+
+The code explained below is no longer used (at least not much).
+
 ## Widget learning
 
 We have a learning system that can be though of as a system for learning to make and identify useful _widgets_, where widgets have certain _properties_ which we desire. Thus, the set up is as follows.

@@ -1,6 +1,10 @@
+# Obsolete documentation
+
+The code explained below is no longer used (at least not much).
+
 ## Building learning systems
 
-#### Context:
+### Context:
 
 We have a collection V of vertices and a set of (optional) moves and possibly some combinations on V. Thus, we have a collection, indexed by m : M, of functions
 

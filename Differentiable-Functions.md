@@ -1,3 +1,7 @@
+# Obsolete documentation
+
+The code explained below is no longer used (at least not much).
+
 ## Learning system combinators.
 
 A crucial ingredient for building learning systems is what we call _differentiable functions_. We use the term differentiable function for a function with a gradient (more precisely an adjoint derivative), i.e., (an abstraction of) a differentiable function on a vector space with inner product.
